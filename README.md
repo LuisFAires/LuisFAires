@@ -1,5 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=41B883&height=90&section=header"/>
-
 <div>
     <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&color=41B883&center=true&vCenter=true&width=550&height=75&lines=%F0%9F%91%8B+Hi+there!+my+name+is+Luis;Be+welcome!+%F0%9F%A4%9D" alt="Typing SVG" />
     <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&color=41B883&center=true&vCenter=true&width=550&height=75&lines=%F0%9F%91%8B+Ol%C3%A1!+Meu+nome+%C3%A9+Luis;Seja+bem-vindo!+%F0%9F%A4%9D" alt="Typing SVG" />
@@ -83,15 +81,6 @@
         <img src="https://img.shields.io/badge/Instagram - luisfaires-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
     </a>
 </div>
-<hr>
-<h3>Check out my resume: / Confira meu currículo: 📄🎓</h3>
-<div align="center">
-        <p>English:  <a href="https://raw.githubusercontent.com/LuisFAires/LuisFAires/master/Resume Luis Fillipe - Dev.pdf" download>Download</a></p>
-        <p>Português:  <a href="https://raw.githubusercontent.com/LuisFAires/LuisFAires/master/Currículo Luis Fillipe - Dev.pdf" download>Download</a></p>
-</div>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=41B883&height=90&section=footer"/>
-
-
 <!--
 **LuisFAires/LuisFAires** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
